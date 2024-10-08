@@ -1,10 +1,11 @@
-**DESENVOLVIMENTO DE SISTEMAS ESCALÁVEIS**
+***DESENVOLVIMENTO DE SISTEMAS ESCALÁVEIS***
 
-*1. INTRODUÇÃO*
+**1. INTRODUÇÃO**
 
 A escalabilidade tornou-se um conceito central no desenvolvimento de software, especialmente com o aumento da demanda por sistemas que possam atender milhões de usuários simultaneamente. Conforme as empresas e serviços digitais expandem suas operações, a necessidade de suportar grandes volumes de dados e usuários se torna fundamental para garantir o sucesso do negócio. O presente artigo tem como objetivo explorar as principais estratégias e técnicas empregadas no desenvolvimento de sistemas escaláveis, discutindo arquiteturas, ferramentas e práticas que viabilizam o crescimento sustentável e eficiente de aplicações.
 
-*2. FUNDAMENTAÇÃO TEÓRICA*
+**2. FUNDAMENTAÇÃO TEÓRICA**
+
 *2.1 Conceito de Escalabilidade*
 A escalabilidade de um sistema é a capacidade de crescer em termos de carga de trabalho sem comprometer o desempenho. Segundo Smith (2021), escalabilidade refere-se à "capacidade de um sistema aumentar sua performance proporcionalmente ao aumento da demanda" (SMITH, 2021, p. 45). Existem dois tipos principais de escalabilidade: a escalabilidade horizontal e a vertical. A escalabilidade horizontal ocorre quando novos servidores são adicionados para compartilhar a carga, enquanto a escalabilidade vertical envolve a atualização dos recursos de hardware de um único servidor para suportar mais demanda (SOUZA, 2020).
 
@@ -18,10 +19,12 @@ A escolha de ferramentas e tecnologias é determinante para alcançar a escalabi
 
 O balanceamento de carga é outra técnica essencial para garantir a distribuição adequada das requisições entre diferentes servidores. Esse método assegura que nenhum servidor fique sobrecarregado, mantendo a estabilidade e a performance do sistema. Além disso, bancos de dados distribuídos, como o Cassandra e o MongoDB, oferecem soluções escaláveis para armazenamento de grandes volumes de dados, proporcionando redundância e alta disponibilidade (SILVA, 2020).
 
-*3. CONCLUSÃO*
+**3. CONCLUSÃO**
+
 O desenvolvimento de sistemas escaláveis é essencial para garantir a sustentabilidade e o crescimento contínuo das aplicações modernas. Ao adotar arquiteturas adequadas, como microsserviços e sistemas distribuídos, e utilizar tecnologias como a computação em nuvem, é possível construir sistemas que não só suportam grandes volumes de dados e usuários, mas também oferecem alta disponibilidade e desempenho. O uso de técnicas como balanceamento de carga e bancos de dados distribuídos reforça ainda mais a resiliência e a escalabilidade de aplicações, permitindo que as empresas acompanhem as demandas do mercado de forma eficiente e econômica. Portanto, a implementação dessas práticas é fundamental para o sucesso a longo prazo de sistemas complexos e de grande porte.
 
-*4. REFERÊNCIAS*
+**4. REFERÊNCIAS**
+
 DIAS, Vinícius. Microsserviços: Padrões de Projeto. 2022. Disponível em: https://www.alura.com.br/conteudo/microsservicos-padroes-projeto. Acesso em: 29 set. 2023.
 
 FERNANDES, José. Computação em Nuvem para Sistemas Escaláveis. 2. ed. São Paulo: Editora Técnica, 2019.
