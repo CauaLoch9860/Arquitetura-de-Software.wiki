@@ -1,6 +1,7 @@
 **DESENVOLVIMENTO DE SISTEMAS ESCALÁVEIS**
 
 *1. INTRODUÇÃO*
+
 A escalabilidade tornou-se um conceito central no desenvolvimento de software, especialmente com o aumento da demanda por sistemas que possam atender milhões de usuários simultaneamente. Conforme as empresas e serviços digitais expandem suas operações, a necessidade de suportar grandes volumes de dados e usuários se torna fundamental para garantir o sucesso do negócio. O presente artigo tem como objetivo explorar as principais estratégias e técnicas empregadas no desenvolvimento de sistemas escaláveis, discutindo arquiteturas, ferramentas e práticas que viabilizam o crescimento sustentável e eficiente de aplicações.
 
 *2. FUNDAMENTAÇÃO TEÓRICA*
