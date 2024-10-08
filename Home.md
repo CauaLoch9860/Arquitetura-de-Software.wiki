@@ -25,11 +25,11 @@ O desenvolvimento de sistemas escaláveis é essencial para garantir a sustentab
 
 ***4. REFERÊNCIAS***
 
-DIAS, Vinícius. Microsserviços: Padrões de Projeto. 2022. Disponível em: https://www.alura.com.br/conteudo/microsservicos-padroes-projeto. Acesso em: 29 set. 2023.
+DIAS, Vinícius. Microsserviços: Padrões de Projeto. 2022. Disponível em: https://www.alura.com.br/conteudo/microsservicos-padroes-projeto. 
 
 FERNANDES, José. Computação em Nuvem para Sistemas Escaláveis. 2. ed. São Paulo: Editora Técnica, 2019.
 
-SCATOLIN, Jorge Umberto. Arquitetura Orientada a Serviços e Microsserviços, Computação em Nuvem e Mobile. 2019. Disponível em: https://portalaluno.unyleya.edu.br/1097847/curso/165206/modulo/2816230/sala/216490. Acesso em: 30 set. 2023.
+SCATOLIN, Jorge Umberto. Arquitetura Orientada a Serviços e Microsserviços, Computação em Nuvem e Mobile. 2019.
 
 SILVA, Amanda. Bancos de Dados Distribuídos: Soluções Escaláveis. 2020. Revista de Engenharia de Software, v. 13, n. 2, p. 45-59.
 
