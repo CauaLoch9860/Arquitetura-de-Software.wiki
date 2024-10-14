@@ -1,3 +1,5 @@
+Equipe: Cauã,Daniela, Vinícius Colombo
+
 ****DESENVOLVIMENTO DE SISTEMAS ESCALÁVEIS****
 
 ***1. INTRODUÇÃO***
